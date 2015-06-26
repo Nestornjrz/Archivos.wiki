@@ -1,0 +1,1 @@
+El FILESTREAM  en SqlServer no viene activado de entrada, hay que activarlo, un sitio que me ayudo mucho para activarlo es este: http://www.guillesql.es/Articulos/Configurar_Almacenamiento_FILESTREAM_SQLServer.aspx 
