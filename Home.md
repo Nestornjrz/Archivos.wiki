@@ -1,6 +1,7 @@
 # Bienvenidos a el proyectos archivos
 
-Este proyecto tiene la intencion de adentranse al mundo de los archivos utilizando FILESTREAM en SQL Server 2014 (en este caso el express).
+Este proyecto tiene la intención de adentrase al mundo de los archivos utilizando FILESTREAM en SQL Server 2014 (en este caso el express).
+Es decir guardar los archivos que se suben al servidor vía Web directamente en la base de datos.
 
 ### Requerimientos
 * .NET 4.5.1
