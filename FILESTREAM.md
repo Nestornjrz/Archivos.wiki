@@ -5,7 +5,7 @@ Para los primeros commits utilizo una tabla para ir probando el FilesTream y las
     CREATE TABLE [dbo].[Documentos](
           Id uniqueidentifier ROWGUIDCOL NOT NULL UNIQUE,
           Nombre nvarchar(255) NOT NULL,
-          Documento varbinary(max) FILESTREAM NULL
+          DocumentoFile varbinary(max) FILESTREAM NULL
     )
 
 Esto lo quite de: http://www.programmingapps.net/2014/12/sql-server-guardar-ficheros-usando-filestream/ 
