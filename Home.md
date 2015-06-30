@@ -9,7 +9,7 @@ Es decir guardar los archivos que se suben al servidor vía Web directamente en 
 * WebApi2
 * AngularJs
 * Ui.Bootstrap
-* SqlServer 2014
+* SqlServer 2014 (Hay que activar el FilesTream, no viene activado por defecto)
 
 ### Capas
 La forma en que organizo el código es por capas, y para eso tengo tres capas:
